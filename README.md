@@ -6,6 +6,7 @@
 - 🛠️ Core stack: **Laravel, Next.js, Python, React, TypeScript, PHP, Node.js**
 - 🗄️ Databases: **MySQL, MongoDB**
 - 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/mirza-usman-khalid/)
+- 🌐 Portfolio: https://usmanportfolio.nuxlay.com/
 
 ## What I build
 
